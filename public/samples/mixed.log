@@ -1,0 +1,6 @@
+Nov 17 03:12:45 bastion-01 sshd[9]: Failed password for invalid user admin from 203.0.113.45 port 22 ssh2
+198.51.100.23 - - [17/Nov/2026:01:12:00 +0000] "GET /health HTTP/1.1" 404 40 "-" "LarkspurMonitor/3.1"
+Nov 17 02:05:00 fw-edge-01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=198.51.100.23 DST=192.0.2.10 LEN=60 PROTO=TCP SPT=41000 DPT=22 BYTES_OUT=60 BYTES_IN=40
+{"TimeCreated":"2026-11-17T09:00:00.000Z","EventID":4625,"Computer":"dc-01.larkspur.example","EventData":{"TargetUserName":"guest","IpAddress":"203.0.113.45","LogonType":"3"}}
+this line is not a log
+another broken line

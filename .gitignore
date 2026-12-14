@@ -1,0 +1,11 @@
+node_modules
+dist
+build
+.output
+.nitro
+.vercel
+.env*
+test-results
+playwright-report
+coverage
+.privacy-denylist

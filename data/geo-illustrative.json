@@ -1,0 +1,32 @@
+{
+  "192.0.2.50": {
+    "city": "Cedar Hollow (illustrative)",
+    "lat": 36.1627,
+    "lon": -86.7816,
+    "note": "HQ campus"
+  },
+  "198.51.100.200": {
+    "city": "Port Meridian (illustrative)",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "note": "Far city"
+  },
+  "10.20.2.15": {
+    "city": "Cedar Hollow build lab (illustrative)",
+    "lat": 36.17,
+    "lon": -86.79,
+    "note": "Internal"
+  },
+  "10.20.3.21": {
+    "city": "Cedar Hollow finance (illustrative)",
+    "lat": 36.16,
+    "lon": -86.78,
+    "note": "Internal"
+  },
+  "10.20.9.9": {
+    "city": "Cedar Hollow SOC (illustrative)",
+    "lat": 36.15,
+    "lon": -86.77,
+    "note": "Scanner"
+  }
+}

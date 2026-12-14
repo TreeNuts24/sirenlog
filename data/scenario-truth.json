@@ -1,0 +1,443 @@
+{
+  "caseId": "LS-2026-0042",
+  "eventCount": 3350,
+  "alerts": [
+    {
+      "id": "A-001",
+      "key": "WEB-04|198.51.100.23",
+      "ruleId": "WEB-04",
+      "primary": "198.51.100.23",
+      "severity": "medium",
+      "risk": 50,
+      "eventCount": 123,
+      "attack": [
+        "T1595.002"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-002",
+      "key": "WEB-05|198.51.100.23",
+      "ruleId": "WEB-05",
+      "primary": "198.51.100.23",
+      "severity": "medium",
+      "risk": 50,
+      "eventCount": 10,
+      "attack": [
+        "T1595.003"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-003",
+      "key": "WEB-01|198.51.100.23",
+      "ruleId": "WEB-01",
+      "primary": "198.51.100.23",
+      "severity": "medium",
+      "risk": 50,
+      "eventCount": 1,
+      "attack": [
+        "T1190"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-004",
+      "key": "WEB-02|198.51.100.23",
+      "ruleId": "WEB-02",
+      "primary": "198.51.100.23",
+      "severity": "medium",
+      "risk": 50,
+      "eventCount": 1,
+      "attack": [
+        "T1190"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-005",
+      "key": "WEB-03|198.51.100.23",
+      "ruleId": "WEB-03",
+      "primary": "198.51.100.23",
+      "severity": "low",
+      "risk": 25,
+      "eventCount": 1,
+      "attack": [
+        "T1190"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-006",
+      "key": "FW-03|198.51.100.23",
+      "ruleId": "FW-03",
+      "primary": "198.51.100.23",
+      "severity": "high",
+      "risk": 80,
+      "eventCount": 33,
+      "attack": [
+        "T1190"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-007",
+      "key": "FW-01|198.51.100.23",
+      "ruleId": "FW-01",
+      "primary": "198.51.100.23",
+      "severity": "medium",
+      "risk": 50,
+      "eventCount": 15,
+      "attack": [
+        "T1595",
+        "T1046"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-008",
+      "key": "AUTH-05|finance-01",
+      "ruleId": "AUTH-05",
+      "primary": "finance-01",
+      "severity": "low",
+      "risk": 25,
+      "eventCount": 1,
+      "attack": [
+        "T1078"
+      ],
+      "verdict": "benign",
+      "status": "closed"
+    },
+    {
+      "id": "A-009",
+      "key": "AUTH-01|203.0.113.45",
+      "ruleId": "AUTH-01",
+      "primary": "203.0.113.45",
+      "severity": "high",
+      "risk": 75,
+      "eventCount": 76,
+      "attack": [
+        "T1110.001"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-010",
+      "key": "WEB-06|203.0.113.77",
+      "ruleId": "WEB-06",
+      "primary": "203.0.113.77",
+      "severity": "high",
+      "risk": 85,
+      "eventCount": 30,
+      "attack": [
+        "T1110"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-011",
+      "key": "AUTH-04|203.0.113.45",
+      "ruleId": "AUTH-04",
+      "primary": "203.0.113.45",
+      "severity": "critical",
+      "risk": 100,
+      "eventCount": 121,
+      "attack": [
+        "T1110",
+        "T1078"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-012",
+      "key": "AUTH-03|203.0.113.45",
+      "ruleId": "AUTH-03",
+      "primary": "203.0.113.45",
+      "severity": "medium",
+      "risk": 50,
+      "eventCount": 5,
+      "attack": [
+        "T1087.001"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-013",
+      "key": "AUTH-07|svc-backup",
+      "ruleId": "AUTH-07",
+      "primary": "svc-backup",
+      "severity": "high",
+      "risk": 85,
+      "eventCount": 5,
+      "attack": [
+        "T1136.001",
+        "T1548.003"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-014",
+      "key": "WIN-01|203.0.113.45",
+      "ruleId": "WIN-01",
+      "primary": "203.0.113.45",
+      "severity": "medium",
+      "risk": 50,
+      "eventCount": 12,
+      "attack": [
+        "T1110"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-015",
+      "key": "WIN-02|203.0.113.45",
+      "ruleId": "WIN-02",
+      "primary": "203.0.113.45",
+      "severity": "critical",
+      "risk": 100,
+      "eventCount": 13,
+      "attack": [
+        "T1078",
+        "T1021.001"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-016",
+      "key": "WIN-05|guest",
+      "ruleId": "WIN-05",
+      "primary": "guest",
+      "severity": "low",
+      "risk": 25,
+      "eventCount": 1,
+      "attack": [
+        "T1110"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-017",
+      "key": "WIN-03|support-tmp",
+      "ruleId": "WIN-03",
+      "primary": "support-tmp",
+      "severity": "high",
+      "risk": 85,
+      "eventCount": 2,
+      "attack": [
+        "T1136.001",
+        "T1098"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-018",
+      "key": "WIN-04|dc-01.larkspur.example",
+      "ruleId": "WIN-04",
+      "primary": "dc-01.larkspur.example",
+      "severity": "critical",
+      "risk": 100,
+      "eventCount": 1,
+      "attack": [
+        "T1070.001"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-019",
+      "key": "FW-04|203.0.113.99",
+      "ruleId": "FW-04",
+      "primary": "203.0.113.99",
+      "severity": "high",
+      "risk": 80,
+      "eventCount": 3,
+      "attack": [
+        "T1041",
+        "T1048"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-020",
+      "key": "FW-05|203.0.113.99",
+      "ruleId": "FW-05",
+      "primary": "203.0.113.99",
+      "severity": "medium",
+      "risk": 55,
+      "eventCount": 60,
+      "attack": [
+        "T1071.001"
+      ],
+      "verdict": "true_positive",
+      "status": "in_progress"
+    },
+    {
+      "id": "A-021",
+      "key": "WEB-04|192.0.2.77",
+      "ruleId": "WEB-04",
+      "primary": "192.0.2.77",
+      "severity": "medium",
+      "risk": 45,
+      "eventCount": 120,
+      "attack": [
+        "T1595.002"
+      ],
+      "verdict": "false_positive",
+      "status": "closed"
+    },
+    {
+      "id": "A-022",
+      "key": "AUTH-06|ops-admin",
+      "ruleId": "AUTH-06",
+      "primary": "ops-admin",
+      "severity": "high",
+      "risk": 75,
+      "eventCount": 2,
+      "attack": [
+        "T1078"
+      ],
+      "verdict": "escalate",
+      "status": "escalated"
+    },
+    {
+      "id": "A-023",
+      "key": "AUTH-04|10.20.2.15",
+      "ruleId": "AUTH-04",
+      "primary": "10.20.2.15",
+      "severity": "critical",
+      "risk": 95,
+      "eventCount": 7,
+      "attack": [
+        "T1110",
+        "T1078"
+      ],
+      "verdict": "false_positive",
+      "status": "closed"
+    },
+    {
+      "id": "A-024",
+      "key": "FW-01|10.20.9.9",
+      "ruleId": "FW-01",
+      "primary": "10.20.9.9",
+      "severity": "medium",
+      "risk": 35,
+      "eventCount": 15,
+      "attack": [
+        "T1595",
+        "T1046"
+      ],
+      "verdict": "benign",
+      "status": "closed"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "INC-3",
+      "severity": "critical",
+      "alertIds": [
+        "A-009",
+        "A-010",
+        "A-011",
+        "A-012",
+        "A-013",
+        "A-014",
+        "A-015",
+        "A-016",
+        "A-017",
+        "A-018",
+        "A-019",
+        "A-020"
+      ],
+      "sources": [
+        "auth",
+        "web",
+        "windows",
+        "firewall"
+      ]
+    },
+    {
+      "id": "INC-6",
+      "severity": "critical",
+      "alertIds": [
+        "A-023"
+      ],
+      "sources": [
+        "auth"
+      ]
+    },
+    {
+      "id": "INC-1",
+      "severity": "high",
+      "alertIds": [
+        "A-001",
+        "A-002",
+        "A-003",
+        "A-004",
+        "A-005",
+        "A-006",
+        "A-007"
+      ],
+      "sources": [
+        "web",
+        "firewall"
+      ]
+    },
+    {
+      "id": "INC-5",
+      "severity": "high",
+      "alertIds": [
+        "A-022"
+      ],
+      "sources": [
+        "auth"
+      ]
+    },
+    {
+      "id": "INC-4",
+      "severity": "medium",
+      "alertIds": [
+        "A-021"
+      ],
+      "sources": [
+        "web"
+      ]
+    },
+    {
+      "id": "INC-7",
+      "severity": "medium",
+      "alertIds": [
+        "A-024"
+      ],
+      "sources": [
+        "firewall"
+      ]
+    },
+    {
+      "id": "INC-2",
+      "severity": "low",
+      "alertIds": [
+        "A-008"
+      ],
+      "sources": [
+        "auth"
+      ]
+    }
+  ]
+}

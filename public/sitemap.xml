@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sirenlog.zighresume.com/</loc></url>
+  <url><loc>https://sirenlog.zighresume.com/alerts</loc></url>
+  <url><loc>https://sirenlog.zighresume.com/logs</loc></url>
+  <url><loc>https://sirenlog.zighresume.com/iocs</loc></url>
+  <url><loc>https://sirenlog.zighresume.com/timeline</loc></url>
+  <url><loc>https://sirenlog.zighresume.com/detections</loc></url>
+  <url><loc>https://sirenlog.zighresume.com/import</loc></url>
+  <url><loc>https://sirenlog.zighresume.com/report</loc></url>
+  <url><loc>https://sirenlog.zighresume.com/about</loc></url>
+</urlset>
