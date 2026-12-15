@@ -1,6 +1,4 @@
 import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
-import { AuthProvider } from "@/lib/auth/provider";
-import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import { SessionProvider } from "@/components/siren/state";
 import { Shell } from "@/components/siren/chrome";
 import appCss from "../styles.css?url";
@@ -19,12 +17,26 @@ export const Route = createRootRoute({
           "Triage a fictional company's security alerts in your browser. No install, no login.",
       },
       { name: "theme-color", content: "#8d4318" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:title", content: "Sirenlog" },
+      { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://sirenlog.zighresume.com/og.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { name: "twitter:image", content: "https://sirenlog.zighresume.com/og.jpg" },
+      {
+        property: "og:image:alt",
+        content: "Sirenlog overview screen showing top alerts by risk",
+      },
+      { name: "apple-mobile-web-app-title", content: "Sirenlog" },
+      { name: "apple-mobile-web-app-status-bar-style", content: "black" },
     ],
     links: [
+      { rel: "icon", href: "/favicon.ico", sizes: "32x32" },
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       { rel: "stylesheet", href: appCss },
-      { rel: "manifest", href: "/__grok/manifest.webmanifest" },
-      { rel: "apple-touch-icon", href: "/__grok/icon-180.png" },
+      { rel: "manifest", href: "/manifest.webmanifest" },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
   }),
   component: RootComponent,
@@ -39,14 +51,11 @@ function RootComponent() {
         <HeadContent />
       </head>
       <body>
-        <PreviewHostBridge />
-        <AuthProvider>
-          <SessionProvider>
-            <Shell>
-              <Outlet />
-            </Shell>
-          </SessionProvider>
-        </AuthProvider>
+        <SessionProvider>
+          <Shell>
+            <Outlet />
+          </Shell>
+        </SessionProvider>
         <Scripts />
       </body>
     </html>

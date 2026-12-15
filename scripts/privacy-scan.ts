@@ -1,5 +1,5 @@
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
-import { join } from "node:path";
+import { join, relative, resolve, sep } from "node:path";
 
 const fromArgs = process.argv.slice(2);
 const roots = fromArgs.length
@@ -26,6 +26,13 @@ if (!existsSync(".privacy-denylist")) {
   }
 }
 
+// Skip only the repo-root docs/prompts/ folder (prompt docs quote the guardrail
+// text). Nested folders such as src/docs/prompts/ are still scanned.
+function isPromptDoc(file: string): boolean {
+  const rel = relative(process.cwd(), resolve(file)).split(sep).join("/");
+  return rel.startsWith("docs/prompts/");
+}
+
 function files(path: string, out: string[] = []): string[] {
   if (!existsSync(path)) return out;
   const stat = statSync(path);
@@ -43,11 +50,7 @@ function files(path: string, out: string[] = []): string[] {
 let hits = 0;
 for (const root of roots) {
   for (const file of files(root)) {
-    if (
-      file.startsWith(join("docs", "prompts") + "/") ||
-      file.includes("/" + join("docs", "prompts") + "/")
-    )
-      continue;
+    if (isPromptDoc(file)) continue;
     if (/\.(png|jpg|jpeg|webp|gif|ico|woff2?)$/i.test(file)) continue;
     const text = readFileSync(file, "utf8");
     for (const needle of extra) {

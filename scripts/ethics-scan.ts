@@ -1,5 +1,5 @@
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
-import { join } from "node:path";
+import { join, relative, resolve, sep } from "node:path";
 
 const fromArgs = process.argv.slice(2);
 const roots = fromArgs.length
@@ -39,6 +39,13 @@ const allowedHosts = new Set([
   "grok.com",
 ]);
 
+// Skip only the repo-root docs/prompts/ folder (prompt docs quote the guardrail
+// text). Nested folders such as src/docs/prompts/ are still scanned.
+function isPromptDoc(file: string): boolean {
+  const rel = relative(process.cwd(), resolve(file)).split(sep).join("/");
+  return rel.startsWith("docs/prompts/");
+}
+
 function files(path: string, out: string[] = []): string[] {
   if (!existsSync(path)) return out;
   if (statSync(path).isFile()) {
@@ -57,11 +64,7 @@ function skipFile(file: string): boolean {
   if (file.includes(`${join("public", "__grok")}`) || file.includes("/__grok/")) return true;
   if (file.endsWith("docs/LINKCHECK.md") || file.endsWith("LINKCHECK.md")) return true;
   // Prompt docs quote the guardrail text and list the platform URLs to remove.
-  if (
-    file.startsWith(join("docs", "prompts") + "/") ||
-    file.includes("/" + join("docs", "prompts") + "/")
-  )
-    return true;
+  if (isPromptDoc(file)) return true;
   if (file.endsWith("markdown.xss.fixture.ts")) return true;
   return false;
 }
