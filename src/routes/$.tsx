@@ -7,7 +7,6 @@ export const Route = createFileRoute("/$")({
       { name: "description", content: "That Sirenlog page does not exist." },
       { name: "robots", content: "noindex" },
     ],
-    links: [{ rel: "canonical", href: "https://sirenlog.zighresume.com/404" }],
   }),
   loader: () => {
     throw notFound();
