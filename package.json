@@ -19,7 +19,7 @@
     "privacy:scan": "node --experimental-strip-types scripts/privacy-scan.ts",
     "ethics:scan": "node --experimental-strip-types scripts/ethics-scan.ts",
     "seed:check": "node --experimental-strip-types scripts/seed-check.ts",
-    "qa": "npm run typecheck && npm run lint && npm run format:check && npm run test && npm run build && npm run privacy:scan && npm run ethics:scan && npm run seed:check",
+    "qa": "npm run typecheck && npm run lint && npm run format:check && npm run test && npm run build && npm run privacy:scan && npm run ethics:scan && npm run seed:check && node --test scripts/check-no-grok.test.mjs",
     "lint": "eslint . --max-warnings 0",
     "format": "prettier --write .",
     "check:no-grok": "node scripts/check-no-grok.mjs"
