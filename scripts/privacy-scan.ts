@@ -43,6 +43,7 @@ function files(path: string, out: string[] = []): string[] {
 let hits = 0;
 for (const root of roots) {
   for (const file of files(root)) {
+    if (file.startsWith(join("docs", "prompts") + "/") || file.includes("/" + join("docs", "prompts") + "/")) continue;
     if (/\.(png|jpg|jpeg|webp|gif|ico|woff2?)$/i.test(file)) continue;
     const text = readFileSync(file, "utf8");
     for (const needle of extra) {

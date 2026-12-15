@@ -56,6 +56,8 @@ function files(path: string, out: string[] = []): string[] {
 function skipFile(file: string): boolean {
   if (file.includes(`${join("public", "__grok")}`) || file.includes("/__grok/")) return true;
   if (file.endsWith("docs/LINKCHECK.md") || file.endsWith("LINKCHECK.md")) return true;
+  // Prompt docs quote the guardrail text and list the platform URLs to remove.
+  if (file.startsWith(join("docs", "prompts") + "/") || file.includes("/" + join("docs", "prompts") + "/")) return true;
   if (file.endsWith("markdown.xss.fixture.ts")) return true;
   return false;
 }
